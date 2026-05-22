@@ -1,0 +1,6 @@
+{
+  "name": "Barbearia Seu Tom",
+  "description": "Landing Page prêmium para a Barbearia Seu Tom em Feira de Santana, focada em conversão e experiência moderna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
