@@ -133,6 +133,9 @@ export default function App() {
             <a href={waLink} target="_blank" className="btn-gold px-6 sm:px-8 py-3.5 sm:py-4 rounded text-sm sm:text-base font-condensed uppercase tracking-widest inline-flex items-center justify-center gap-2">
               <i className="fa-brands fa-whatsapp text-base sm:text-lg"></i> Fale conosco pelo WhatsApp
             </a>
+            <a href="https://www.instagram.com/barbeariaseutom" target="_blank" rel="noopener noreferrer" className="btn-outline-gold px-6 sm:px-8 py-3.5 sm:py-4 rounded text-sm sm:text-base font-condensed uppercase tracking-widest inline-flex items-center justify-center gap-2">
+              Instagram <i className="fa-brands fa-instagram text-xs sm:text-sm text-gold-500"></i>
+            </a>
             <a href="#servicos" className="btn-outline-gold px-6 sm:px-8 py-3.5 sm:py-4 rounded text-sm sm:text-base font-condensed uppercase tracking-widest inline-flex items-center justify-center gap-2">
               Ver Serviços <i className="fa-solid fa-arrow-down text-xs sm:text-sm"></i>
             </a>
@@ -366,10 +369,10 @@ export default function App() {
             {[
               { img: 'https://drive.google.com/thumbnail?id=1W_lcA-jpU2M9i7AQjqQ4k73cIaB-LZvM&sz=w1000', label: 'Corte Moderno' },
               { img: 'https://drive.google.com/thumbnail?id=1WA7L9GPKz0I7YIihMQBRvF2UuFSoEMcn&sz=w1000', label: 'Barba & Estilo' },
-              { img: 'https://drive.google.com/thumbnail?id=1lUG0X7iYfQ-sU8DeVdv3bh4CW4nAtq4c&sz=w1000', label: 'Acabamento' },
-              { img: 'https://drive.google.com/thumbnail?id=1jaJRmK2kB_UQjKHEdOR4oLIZJV2u3cRv&sz=w1000', label: 'Ambiente' },
-              { img: 'https://drive.google.com/thumbnail?id=1xIAGDfBkfd9MqEEDDhOMRwO3ZjHj6Vd8&sz=w1000', label: 'Tesoura & Arte' },
+              { img: 'https://drive.google.com/thumbnail?id=1up3mq0cWHGsjGxKtO_TcqvpDRB2q-s86&sz=w1000', label: 'Corte Especial' },
               { img: 'https://drive.google.com/thumbnail?id=1wO1zsrzqnhjKUYq_GX2SMUQf_kLOglp2&sz=w1000', label: 'Tradição' },
+              { img: 'https://drive.google.com/thumbnail?id=1xIAGDfBkfd9MqEEDDhOMRwO3ZjHj6Vd8&sz=w1000', label: 'Tesoura & Arte' },
+              { img: 'https://drive.google.com/thumbnail?id=1jaJRmK2kB_UQjKHEdOR4oLIZJV2u3cRv&sz=w1000', label: 'Ambiente' },
               { img: 'https://drive.google.com/thumbnail?id=102JBd18wvj3MzbrahnqbnEXXZUHdYunc&sz=w1000', label: 'Cuidado Facial' },
               { img: 'https://drive.google.com/thumbnail?id=1VD5jjT6wX-v02Ga7rrCQE4tp_fI9d6g0&sz=w1000', label: 'Estilo Seu Tom' },
             ].map((img, i) => (
@@ -411,7 +414,7 @@ export default function App() {
                   { label: 'Google Maps', url: 'https://maps.app.goo.gl/yYdZQACj8G1JnNGi6', icon: 'fa-location-arrow' }
                 ] 
               },
-              { icon: 'fa-whatsapp', cat: 'WhatsApp', line1: '+55 75 9295-2529', link: waLink },
+              { icon: 'fa-whatsapp', cat: 'WhatsApp', line1: '+55 75 9 9295-2529', link: waLink },
             ].map(info => (
               <motion.div key={info.cat} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={REVEAL_VARIANTS} className="card-dark rounded-xl p-5 sm:p-6 flex items-start gap-4 sm:gap-5">
                 <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full price-badge flex items-center justify-center flex-shrink-0 mt-0.5">
