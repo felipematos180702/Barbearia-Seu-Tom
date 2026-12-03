@@ -226,7 +226,7 @@ export default function App() {
             <h2 className="font-display text-4xl md:text-5xl text-white font-bold mb-4">Serviços & <span className="gold-text">Preços</span></h2>
             <p className="text-gold-400 font-condensed uppercase tracking-widest text-sm mb-4">Atendimento exclusivo por ordem de chegada</p>
             <div className="gold-line mx-auto mb-4"></div>
-            <p className="text-gray-400 max-w-md mx-auto font-light">Qualidade sem surpresas. Preços justos para um serviço que supera expectativas.</p>
+            <p className="text-gray-400 max-w-md mx-auto font-light">Qualidade sem surpresas. Preços justos para um serviço que supera expectativas</p>
           </motion.div>
 
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
