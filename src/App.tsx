@@ -231,9 +231,9 @@ export default function App() {
 
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
             {[
-              { icon: 'fa-chair', desktopIcon: 'fa-scissors', name: 'Corte na Máquina', desc: 'Corte na máquina com acabamento perfeito', price: '29,99' },
+              { icon: 'fa-chair', desktopIcon: 'fa-scissors', name: 'Corte', desc: 'Corte na máquina ou tesoura com acabamento perfeito', price: '29,99' },
               { icon: 'fa-user-tie', name: 'Barba', desc: 'Modelagem e acabamento com navalha', price: '19,99' },
-              { icon: 'fa-cut', name: 'Corte na Tesoura', desc: 'Corte artesanal com tesoura profissional', price: '29,99' },
+              { icon: 'fa-cut', name: 'Cabelo e Barba', desc: 'Corte completo + barba alinhada com navalha', price: '44,99' },
               { icon: 'fa-child', name: 'Corte Infantil', desc: 'Cuidado e paciência para os pequenos', price: '34,99' },
               { icon: 'fa-eye', name: 'Sobrancelha', desc: 'Desenho e limpeza', price: '9,99' },
               { icon: 'fa-id-badge', name: 'Acabamento/perfil', desc: 'Ajuste fino nos contornos e pezinho', price: '9,99' },
@@ -259,8 +259,8 @@ export default function App() {
                 
                 <div className="p-4 sm:p-8 text-center flex flex-col h-full">
                   <div className={`w-10 h-10 sm:w-14 sm:h-14 rounded-full ${s.popular ? 'bg-gold-500/20 border border-gold-500/40' : 'price-badge'} flex items-center justify-center mx-auto mb-3 sm:mb-5 flex-shrink-0`}>
-                    <i className={`fa-solid ${s.name === 'Corte na Máquina' ? 'fa-chair sm:hidden' : s.icon} text-gold-400 text-base sm:text-xl`}></i>
-                    {s.name === 'Corte na Máquina' && <i className="fa-solid fa-scissors text-gold-400 text-base sm:text-xl hidden sm:inline-block"></i>}
+                    <i className={`fa-solid ${s.name === 'Corte' ? 'fa-chair sm:hidden' : s.icon} text-gold-400 text-base sm:text-xl`}></i>
+                    {s.name === 'Corte' && <i className="fa-solid fa-scissors text-gold-400 text-base sm:text-xl hidden sm:inline-block"></i>}
                   </div>
                   <h3 className={`font-display text-white font-semibold mb-1 sm:mb-2 text-center mx-auto ${s.name === 'Acabamento/perfil' ? 'text-[13px] sm:text-xl px-1' : 'text-base sm:text-xl'}`}>
                     {s.name === 'Acabamento/perfil' ? (
